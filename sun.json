@@ -1,0 +1,382 @@
+{
+  "id": "sun-worlddestroyar",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@worlddestroyar Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_894e7f563020",
+    "display_name": "worlddestroyar",
+    "user_id": "@worlddestroyar",
+    "description": "Community Archive-derived proof-of-search sun for @worlddestroyar.",
+    "document_count": 241,
+    "word_count": 6104,
+    "active_days": 51,
+    "emissions": [
+      "Language",
+      "New",
+      "Knowledge",
+      "Think",
+      "World",
+      "Hifrommichaelv"
+    ],
+    "generated_at": "2026-06-28T14:44:12.469048+00:00",
+    "color": "#f59e0b",
+    "mass": 8.717
+  },
+  "planets": [
+    {
+      "id": "planet_59de713ca8bb",
+      "name": "Language",
+      "summary": "Archive cluster around language: 175 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "language",
+        "real",
+        "don",
+        "need",
+        "other"
+      ],
+      "artifacts": [
+        {
+          "id": "art_173211443c1f",
+          "title": "Language receipt from 2025-12-05",
+          "excerpt": "@mathematics_inc Fire your web designer pls. Plain html next time.",
+          "source_document_id": "1996851831646134754",
+          "timestamp": "2025-12-05T07:59:11+00:00",
+          "url": "https://x.com/worlddestroyar/status/1996851831646134754",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: language, real, don, need."
+        },
+        {
+          "id": "art_bfd8f355fb23",
+          "title": "Language receipt from 2025-11-01",
+          "excerpt": "@punished_daniel if this happened you were already underclass but the good news is nothing is permanent",
+          "source_document_id": "1984728998685945882",
+          "timestamp": "2025-11-01T21:07:22+00:00",
+          "url": "https://x.com/worlddestroyar/status/1984728998685945882",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: language, real, don, need."
+        },
+        {
+          "id": "art_6e47a35c89b5",
+          "title": "Language receipt from 2025-12-13",
+          "excerpt": "@Algon_33 could have?",
+          "source_document_id": "1999916752218845355",
+          "timestamp": "2025-12-13T18:58:05+00:00",
+          "url": "https://x.com/worlddestroyar/status/1999916752218845355",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: language, real, don, need."
+        },
+        {
+          "id": "art_2fc6f18ba299",
+          "title": "Language receipt from 2025-12-08",
+          "excerpt": "I want to pour out the contents of my mind into a perfectly coherent theory that others can interact with. Where are the systematizers? Twitter is anti-systematic. Blog posts are anti-systematic. Even text itself is insufficient as a medium.",
+          "source_document_id": "1998144891684065314",
+          "timestamp": "2025-12-08T21:37:20+00:00",
+          "url": "https://x.com/worlddestroyar/status/1998144891684065314",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: language, real, don, need."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_bbf6027b59a1",
+      "proof_score": 0.867,
+      "mass": 24.843,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_d3910cb543a9",
+      "name": "New",
+      "summary": "Archive cluster around new: 21 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "new",
+        "knowledge",
+        "something",
+        "contrived",
+        "higher"
+      ],
+      "artifacts": [
+        {
+          "id": "art_a305a168b15d",
+          "title": "New receipt from 2025-11-15",
+          "excerpt": "A higher game theory of gradual revelation of new knowledge that would transform the base game in radically different ways depending on the order in which it is revealed.",
+          "source_document_id": "1989735128445448310",
+          "timestamp": "2025-11-15T16:39:56+00:00",
+          "url": "https://x.com/worlddestroyar/status/1989735128445448310",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: new, knowledge, something, contrived."
+        },
+        {
+          "id": "art_ecf00f033d1f",
+          "title": "New receipt from 2025-11-19",
+          "excerpt": "What are we doing when we explain things to each other? How can we receive a new idea that is more than a combination of old ideas? Or, less ambitiously, how do we apply an idea in one domain to another? What is even a domain?",
+          "source_document_id": "1991106659608064222",
+          "timestamp": "2025-11-19T11:29:55+00:00",
+          "url": "https://x.com/worlddestroyar/status/1991106659608064222",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: new, knowledge, something, contrived."
+        },
+        {
+          "id": "art_598f75539fb0",
+          "title": "New receipt from 2025-11-19",
+          "excerpt": "What are we doing in our minds when we rewrite a model to incorporate a new insight into it without removing the old stuff?",
+          "source_document_id": "1991106152789401636",
+          "timestamp": "2025-11-19T11:27:54+00:00",
+          "url": "https://x.com/worlddestroyar/status/1991106152789401636",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: new, knowledge, something, contrived."
+        },
+        {
+          "id": "art_61ef34e67ade",
+          "title": "New receipt from 2025-12-03",
+          "excerpt": "If you were a really smart fish who managed to discover General Relativity, you would have wasted your time. This new knowledge would be totally useless to you. Your have to first reach beyond fishness, become something more, so you can exploit higher knowledge with technology. Anything new we can say about the world should be automatically useful. We should already have the infrastructure to make answers to arbitrary questions economically rewarding.",
+          "source_document_id": "1996114007510470656",
+          "timestamp": "2025-12-03T07:07:20.000Z",
+          "url": "",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: new, knowledge, something, contrived."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d145c90d511d",
+      "proof_score": 0.659,
+      "mass": 20.211,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_0c6050f9571b",
+      "name": "Knowledge",
+      "summary": "Archive cluster around knowledge: 4 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "knowledge",
+        "approximate",
+        "exact",
+        "authority",
+        "mathematical"
+      ],
+      "artifacts": [
+        {
+          "id": "art_45013772bf30",
+          "title": "Knowledge receipt from 2025-12-27",
+          "excerpt": "@Webfarercurious An anti-mind is an infection of a brain that makes it deny and destroy knowledge (and harm minds that refuse to do so) in order to comply with authority or things in the air that are effectively authority.",
+          "source_document_id": "2004949386456076348",
+          "timestamp": "2025-12-27T16:15:58+00:00",
+          "url": "https://x.com/worlddestroyar/status/2004949386456076348",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: knowledge, approximate, exact, authority."
+        },
+        {
+          "id": "art_b6ec8ed4d24b",
+          "title": "Knowledge receipt from 2025-12-01",
+          "excerpt": "What is the mathematical structure that describes the objective of an organism that could be loosely stated as \"increase mastery over the universe, build machines, program matter?\" Can we actually generalize from particular examples? What is happening in Factorio? What is \"capability?\" What is knowledge? How can we talk about sensorimotor capacity and its expansion?",
+          "source_document_id": "1995441770289573888",
+          "timestamp": "2025-12-01T10:36:06.000Z",
+          "url": "",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: knowledge, approximate, exact, authority."
+        },
+        {
+          "id": "art_75a17b4a42cd",
+          "title": "Knowledge receipt from 2025-12-01",
+          "excerpt": "You can't approximate if you don't know the exact thing you're trying to approximate. Approximation requires that exact knowledge.",
+          "source_document_id": "1995448329207992735",
+          "timestamp": "2025-12-01T11:02:09+00:00",
+          "url": "https://x.com/worlddestroyar/status/1995448329207992735",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: knowledge, approximate, exact, authority."
+        },
+        {
+          "id": "art_ed68f4b844fa",
+          "title": "Knowledge receipt from 2025-12-31",
+          "excerpt": "What does partial knowledge even mean?",
+          "source_document_id": "2006323387409551551",
+          "timestamp": "2025-12-31T11:15:45+00:00",
+          "url": "https://x.com/worlddestroyar/status/2006323387409551551",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: knowledge, approximate, exact, authority."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_0a48412d94e7",
+      "proof_score": 0.511,
+      "mass": 14.362,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_ab57adb81c29",
+      "name": "Think",
+      "summary": "Archive cluster around think: 13 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "life",
+        "anti",
+        "only",
+        "trying"
+      ],
+      "artifacts": [
+        {
+          "id": "art_272d605d5b68",
+          "title": "Think receipt from 2025-11-30",
+          "excerpt": "@xenoaesthetics I think serving short term selfish interests and long term civilizational interests are both bad deals in the present environment.",
+          "source_document_id": "1995081054173241436",
+          "timestamp": "2025-11-30T10:42:44+00:00",
+          "url": "https://x.com/worlddestroyar/status/1995081054173241436",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, life, anti, only."
+        },
+        {
+          "id": "art_d21d28ffd688",
+          "title": "Think receipt from 2025-11-20",
+          "excerpt": "@doobeedooway I am about to become obsessed with logics that can talk about statements written in the same logic because that is the only way a mind can exist. Like, you can think that something is a contradiction, but what if that thought contradicts another thought? They have to be in the…",
+          "source_document_id": "1991437794711945401",
+          "timestamp": "2025-11-20T09:25:44+00:00",
+          "url": "https://x.com/worlddestroyar/status/1991437794711945401",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, life, anti, only."
+        },
+        {
+          "id": "art_0158a8bf2685",
+          "title": "Think receipt from 2025-12-20",
+          "excerpt": "@Baalren It's banks lending money to people who dress and talk the right way. So, criminals to criminals. Then buying assets and showing them as collateral for more credit, and so on. Debts are never paid, or so they think.\n\nAnother aspect of GDP might be: https://t.co/iV5z4qYViK",
+          "source_document_id": "2002479877833048239",
+          "timestamp": "2025-12-20T20:43:01+00:00",
+          "url": "https://x.com/worlddestroyar/status/2002479877833048239",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, life, anti, only."
+        },
+        {
+          "id": "art_82d3ed4781db",
+          "title": "Think receipt from 2025-11-15",
+          "excerpt": "@Baalren The tragedy is that it could have been otherwise unless you think it's genetic. I don't think so. It also imposes a massive cost on me to work around their lies without participating in them, not to mention the tragedy of school where I did participate in them.",
+          "source_document_id": "1989808040238018600",
+          "timestamp": "2025-11-15T21:29:40+00:00",
+          "url": "https://x.com/worlddestroyar/status/1989808040238018600",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, life, anti, only."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d08b63c3d5bb",
+      "proof_score": 0.614,
+      "mass": 18.65,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_40b08939bda3",
+      "name": "World",
+      "summary": "Archive cluster around world: 11 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "world",
+        "fuzzy",
+        "mind",
+        "same",
+        "over"
+      ],
+      "artifacts": [
+        {
+          "id": "art_82f5620f9a1b",
+          "title": "World receipt from 2025-12-13",
+          "excerpt": "There is nothing \"fuzzy\" or \"nebulous\" in the world. There are things you failed to represent properly so they look fuzzy. Calling it fuzzy might be an attempt to blame others for your failure or to rope them into the same failure. \n\nAn approximation is a different thing. It…",
+          "source_document_id": "1999792081452036267",
+          "timestamp": "2025-12-13T10:42:41+00:00",
+          "url": "https://x.com/worlddestroyar/status/1999792081452036267",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: world, fuzzy, mind, same."
+        },
+        {
+          "id": "art_e9e62ef49899",
+          "title": "World receipt from 2025-11-28",
+          "excerpt": "A resonator that extracts energy from the commotion of the world and funnels it into another machine that terraforms.",
+          "source_document_id": "1994342719804658056",
+          "timestamp": "2025-11-28T09:48:52+00:00",
+          "url": "https://x.com/worlddestroyar/status/1994342719804658056",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: world, fuzzy, mind, same."
+        },
+        {
+          "id": "art_fb297197a868",
+          "title": "World receipt from 2025-12-13",
+          "excerpt": "There is nothing \"fuzzy\" or \"nebulous\" in the world. There are things you failed to represent properly so they look fuzzy. Calling it fuzzy might be an attempt to blame others for your failure or to rope them into the same failure. \n\nAn approximation is a different thing. It requires exact definition. So does statistics. There is nothing fuzzy about these.",
+          "source_document_id": "1999792081376616449",
+          "timestamp": "2025-12-13T10:42:41.000Z",
+          "url": "",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: world, fuzzy, mind, same."
+        },
+        {
+          "id": "art_99611bf73a1a",
+          "title": "World receipt from 2025-10-28",
+          "excerpt": "The sides of the same coin: programmable matter and cryptographically-verifiable and private world-state representation to write contracts over. Both will serve to increase the control of minds over the universe.",
+          "source_document_id": "1983155518496735344",
+          "timestamp": "2025-10-28T12:54:55+00:00",
+          "url": "https://x.com/worlddestroyar/status/1983155518496735344",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: world, fuzzy, mind, same."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_60c2fa533ac4",
+      "proof_score": 0.598,
+      "mass": 17.539,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_3478650b4a8c",
+      "name": "Hifrommichaelv",
+      "summary": "Archive cluster around hifrommichaelv: 17 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "hifrommichaelv",
+        "adinhaykin1",
+        "tao",
+        "told",
+        "rich"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4cc5b2edbec3",
+          "title": "Hifrommichaelv receipt from 2025-12-25",
+          "excerpt": "@HiFromMichaelV @cwebbonline Does this really help anyone? If you take from rich people they'll take even more from you in ways you can't perceive. \n\nAlso, prices may be set higher for people who are thought to be riskier customers, like black people with hostile facial expressions.",
+          "source_document_id": "2004123679559655882",
+          "timestamp": "2025-12-25T09:34:54+00:00",
+          "url": "https://x.com/worlddestroyar/status/2004123679559655882",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hifrommichaelv, adinhaykin1, tao, told."
+        },
+        {
+          "id": "art_d38f0452d120",
+          "title": "Hifrommichaelv receipt from 2025-12-02",
+          "excerpt": "This poll and its paraphrased versions are fascinating. I picked blue like a retard. Maybe people deliberately picking blue to protect accidental-blues are the same phenomenon as mistake theorists denying the existence of conflict theorists? @HiFromMichaelV https://t.co/aWXCHbUUDc",
+          "source_document_id": "1995966624298672131",
+          "timestamp": "2025-12-02T21:21:41+00:00",
+          "url": "https://x.com/worlddestroyar/status/1995966624298672131",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hifrommichaelv, adinhaykin1, tao, told."
+        },
+        {
+          "id": "art_908c3b7eddd5",
+          "title": "Hifrommichaelv receipt from 2025-11-06",
+          "excerpt": "@HiFromMichaelV @DanielGalef Also, instead of contracting with each other, expecting to be told what to do and everything else be taken care of by higher-ups?",
+          "source_document_id": "1986352914198380794",
+          "timestamp": "2025-11-06T08:40:14+00:00",
+          "url": "https://x.com/worlddestroyar/status/1986352914198380794",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hifrommichaelv, adinhaykin1, tao, told."
+        },
+        {
+          "id": "art_aa28c1c9ff65",
+          "title": "Hifrommichaelv receipt from 2025-11-07",
+          "excerpt": "@HiFromMichaelV You want to turn vibes into levers but only defensively because otherwise you'll make the problem worse? So trying to use mind control (\"free energy minimization\") purely defensively? Is there a more general form of this you're aiming at?",
+          "source_document_id": "1986756831473963423",
+          "timestamp": "2025-11-07T11:25:15+00:00",
+          "url": "https://x.com/worlddestroyar/status/1986756831473963423",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hifrommichaelv, adinhaykin1, tao, told."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_285786f94f6e",
+      "proof_score": 0.639,
+      "mass": 17.591,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
