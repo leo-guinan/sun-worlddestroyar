@@ -1,0 +1,16 @@
+{
+  "schema": "community-solar-merged-posts-meta/v1",
+  "row_count": 837,
+  "max_created_at": "2026-06-29T18:03:20+00:00",
+  "max_created_ids": [
+    "2071655773541715974"
+  ],
+  "first_created_at": "2025-10-28T07:35:59+00:00",
+  "id_count": 837,
+  "id_set_sha256": "e4839b820c2c69c94c2c77b3e3371b85cc58b242eb15d0a3feaa3fd9275ae627",
+  "merged_posts_sha256": "6ae404ab8200ce01606a954717fe269fce7b44ced5a17a0f02aaddcf2cdfad3a",
+  "update_paths": [
+    "data/updates/2026-06-29T202022.879221Z0000.tweets.jsonl"
+  ],
+  "generated_at": "2026-06-29T20:20:24.665083+00:00"
+}
